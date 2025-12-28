@@ -1,0 +1,30 @@
+{
+  "feature_columns": [
+    "day_of_week",
+    "platform",
+    "topic_category",
+    "sentiment_score",
+    "sentiment_label",
+    "emotion_type",
+    "toxicity_score",
+    "brand_name",
+    "product_name",
+    "campaign_name",
+    "campaign_phase",
+    "user_past_sentiment_avg",
+    "user_engagement_growth",
+    "buzz_change_rate",
+    "text_all_clean",
+    "post_year",
+    "post_month",
+    "post_day",
+    "post_hour",
+    "is_weekend",
+    "time_of_day",
+    "language_bin",
+    "country",
+    "consumer_industry",
+    "continent"
+  ],
+  "text_col": "text_all_clean"
+}
